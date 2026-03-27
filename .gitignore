@@ -1,0 +1,60 @@
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.a
+# Dependencies
+target/
+lib/
+# Maven-specific
+target/
+.mvn/
+mvn/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+# OS generated files
+.DS_Store
+Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Java build systems
+.gradle/
+build/
+out/
+# Test and coverage
+.junit
+# Package manager caches
+node_modules/
+.npm/
+.yarn/
+.bower-cache/
+.bower-registry/
+```
